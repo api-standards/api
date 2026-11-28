@@ -73,6 +73,7 @@ private fun speaker(
  * - GitHub avatars of accounts whose name and company/role match the speaker, checked to be photos
  * GitHub links are accounts whose name and company/role match the speaker, or that the conference sites link to.
  * Matthew Adams's GitHub account (mwadams, Endjin) is matched on name only.
+ * Stève Sfartz's GitHub avatar (ObjectIsAdvantag) is an illustrated portrait, not a photo.
  */
 internal val allSpeakers: List<Speaker> = listOf(
     speaker(
@@ -387,6 +388,16 @@ internal val allSpeakers: List<Speaker> = listOf(
             Social(name = "GitHub", url = "https://github.com/simonharrer"),
         ),
         photo = "https://github.com/simonharrer.png?size=400",
+    ),
+    speaker(
+        "Stève Sfartz",
+        title = "Principal Architect",
+        company = "Cisco",
+        socials = listOf(
+            Social(name = "LinkedIn", url = "https://www.linkedin.com/in/stevesfartz/"),
+            Social(name = "GitHub", url = "https://github.com/ObjectIsAdvantag"),
+        ),
+        photo = "https://github.com/ObjectIsAdvantag.png?size=400",
     ),
     speaker(
         "Thulisile Sibanda",

@@ -435,24 +435,10 @@ internal val allSlots: List<Slot> = listOf(
         day = 3,
         start = "09:45",
         end = "10:10",
-        title = "Beyond REST: Evolving Arazzo for Real-World Agentic Workflows",
-        speakers = listOf("Naresh Jain"),
+        title = "From OpenAPI to the MCP Description Specification",
+        speakers = listOf("Stève Sfartz"),
         description = """
-        A real-world business workflow rarely stays within the boundaries of a single API style.
-
-        An order might begin with an HTTP API described using OpenAPI, trigger an event described using AsyncAPI, invoke a Protobuf RPC service, query data through GraphQL, and eventually receive an asynchronous notification. Agentic applications make this even more important: an agent needs to understand not just individual API operations, but how capabilities across heterogeneous systems can be composed into a meaningful workflow.
-
-        Arazzo was created to describe sequences of API calls and the dependencies between them. But what happens when the next step isn’t another OpenAPI operation?
-
-        In this talk, we’ll look at how Arazzo is evolving to support heterogeneous API interaction models. Drawing on the work to introduce AsyncAPI, Protocol Buffer RPC and GraphQL support into the Arazzo Specification, we’ll explore some of the surprisingly difficult design questions that emerge when REST-style request/response assumptions disappear.
-
-        How do you represent send and receive operations in an event-driven system? What does a workflow step mean when an RPC is server-streaming or bidirectional? How should GraphQL queries, mutations and subscriptions participate in a workflow? And how can we add these capabilities without turning Arazzo into a collection of protocol-specific special cases?
-
-        We’ll use these questions to explore a broader idea: Arazzo can become a protocol-independent description of how API capabilities are composed to accomplish an outcome.
-
-        That has implications beyond API documentation and testing. For AI agents, an Arazzo workflow can provide something increasingly valuable: an explicit, machine-readable description of which capabilities to invoke, in what sequence, how data flows between them, and what successful execution looks like.
-
-        Rather than asking agents to infer workflows from a collection of disconnected API descriptions, we can start making the workflow itself part of the contract.
+        This session traces how an internal serialization format became the MCP Description initiative. We'll explain why OpenAPI was the starting point, which ideas carried over to MCP, and what it takes to maintain a description specification as the protocol evolves. We'll look at the tooling that makes the specification usable, from editors and validators to mocks and contract checks, and share what we learned as the project moved toward open governance and broader community participation. If you build or deploy MCP servers, you'll see how a shared description can support design reviews, keep documentation aligned with implementation, and help verify what ships to production. You'll also learn how to help shape the specification. If you're building a developer ecosystem around a format, you'll take away practical lessons on what independent tool builders need to adopt it.
         """.trimIndent(),
     ),
     session(
