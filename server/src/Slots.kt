@@ -451,7 +451,7 @@ internal val allSlots: List<Slot> = listOf(
         start = "09:15",
         end = "09:40",
         title = "Beyond the Query: GraphQL Features That Make Frontends Simpler",
-        speakers = listOf("Aurelien David"),
+        speakers = listOf("Aurélien David"),
         description = """
         Fetching data is only the beginning. Some of GraphQL’s most useful features help with what comes next: organizing components, loading another page, keeping the UI in sync after a mutation, and catching mistakes before they reach production.
 

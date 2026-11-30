@@ -71,7 +71,7 @@ internal val allSpeakers: List<Speaker> = listOf(
         photo = "https://github.com/Grinseteddy.png?size=400",
     ),
     speaker(
-        "Aurelien David",
+        "Aurélien David",
         title = "Engineering Manager",
         company = "Pennylane",
         socials = listOf(
