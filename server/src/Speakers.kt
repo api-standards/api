@@ -59,22 +59,6 @@ private fun speaker(
     bio: String? = null,
 ) = Speaker(id = slug(name), name = name, title = title, company = company, bio = bio, socials = socials, photo = photo)
 
-/**
- * All speakers, sorted by name. Details come from "API Standards Conference - FOST Paris 2026 - Speakers.csv".
- *
- * Cleanup applied: whitespace trimmed, "TBD" values dropped, LinkedIn URLs normalized,
- * Lukasz Gornicki's job title and company un-swapped, stray "||" removed from Gabriela Colombo's job title.
- * Hugo Guerrero and Ludovic Dussart are not in the CSV.
- *
- * Photos are a best effort, from (in order of preference):
- * - https://api-standards.joinfost.io/ (8 speakers, some of them GitHub avatars linked from that page)
- * - AsyncAPI conference speaker images (Florence Njeri, Thulisile Sibanda, Ignacio Castillejos)
- * - GraphQL Day London 2026 speaker images, https://graphql.org/day/2026/london/ (David Stutt, Ivan Jančić)
- * - GitHub avatars of accounts whose name and company/role match the speaker, checked to be photos
- * GitHub links are accounts whose name and company/role match the speaker, or that the conference sites link to.
- * Matthew Adams's GitHub account (mwadams, Endjin) is matched on name only.
- * Stève Sfartz's GitHub avatar (ObjectIsAdvantag) is an illustrated portrait, not a photo.
- */
 internal val allSpeakers: List<Speaker> = listOf(
     speaker(
         "Annegret Junker",
@@ -303,6 +287,26 @@ internal val allSpeakers: List<Speaker> = listOf(
         """.trimIndent(),
     ),
     speaker(
+        "Laurent Broudoux",
+        title = "Co-founder",
+        company = "Microcks & Reshapr",
+        socials = listOf(
+            Social(name = "LinkedIn", url = "https://www.linkedin.com/in/laurentbroudoux/"),
+            Social(name = "GitHub", url = "https://github.com/lbroudoux"),
+        ),
+        photo = "https://github.com/lbroudoux.png?size=400",
+        bio = """
+        I am a Cloud Native Architecture expert, an Enterprise Integration problems lover, an Open Source evangelist and Java guru.
+
+        My specialties cover:
+        - Cloud Native Applications design (Kubernetes, OpenShift, Istio and microservices),
+        - API Design, SOA methodologies and tooling & Enterprise Architecture,
+        - DevOps practices and Software factories (Jenkins, Maven, Git, Gradle),
+        - Open Source ecosystems (Apache, Eclipse, Spring, ...),
+        - Java and JEE containers (JBoss, Karaf, Tomcat)
+        """.trimIndent(),
+    ),
+    speaker(
         "Lisa Dusseault",
         title = "CTO",
         company = "Data Transfer Initiative",
@@ -316,11 +320,6 @@ internal val allSpeakers: List<Speaker> = listOf(
         """.trimIndent(),
     ),
     speaker(
-        "Ludovic Dussart",
-        socials = listOf(Social(name = "GitHub", url = "https://github.com/M3lkior")),
-        photo = "https://github.com/M3lkior.png?size=400",
-    ),
-    speaker(
         "Lukasz Gornicki",
         title = "Open Source Maintainer",
         company = "Brain Fart Services",
@@ -331,9 +330,17 @@ internal val allSpeakers: List<Speaker> = listOf(
         photo = "https://github.com/derberg.png?size=400",
     ),
     speaker(
-        "Matthew Adams",
-        socials = listOf(Social(name = "GitHub", url = "https://github.com/mwadams")),
-        photo = "https://github.com/mwadams.png?size=400",
+        "Michael Staib",
+        title = "CEO",
+        company = "Chillicream",
+        socials = listOf(
+            Social(name = "LinkedIn", url = "https://www.linkedin.com/in/michael-staib-31519571/"),
+            Social(name = "GitHub", url = "https://github.com/michaelstaib"),
+        ),
+        photo = "https://github.com/michaelstaib.png?size=400",
+        bio = """
+        Michael is a member of the GraphQL Technical Steering Committee, a Microsoft MVP, and Co-Founder and CEO of ChilliCream. He is the creator of Hot Chocolate, a widely used GraphQL server and client platform for .NET, and one of the authors of the Composite Schema specification. Michael works closely with companies to design scalable GraphQL architectures and is actively shaping the future of GraphQL through open source and standards work.
+        """.trimIndent(),
     ),
     speaker(
         "Miguel Quintero",
@@ -349,19 +356,6 @@ internal val allSpeakers: List<Speaker> = listOf(
             Social(name = "GitHub", url = "https://github.com/nashjain"),
         ),
         photo = "https://github.com/nashjain.png?size=400",
-    ),
-    speaker(
-        "Pascal Senn",
-        title = "COO",
-        company = "Chillicream",
-        socials = listOf(
-            Social(name = "LinkedIn", url = "https://www.linkedin.com/in/pascal-senn-90899a15a/"),
-            Social(name = "GitHub", url = "https://github.com/PascalSenn"),
-        ),
-        photo = "https://github.com/PascalSenn.png?size=400",
-        bio = """
-        I'm co-founder of ChilliCream, where we're passionate about advancing the GraphQL ecosystem. We develop and maintain open-source software, actively help and participate in the community, and create tools that help developers to get the most out of their GraphQL APIs. Since 2025, I’ve also been a member of the GraphQL Technical Steering Committee.
-        """.trimIndent(),
     ),
     speaker(
         "Pubudu Gunatilaka",

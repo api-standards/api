@@ -107,7 +107,7 @@ internal val allSlots: List<Slot> = listOf(
         day = 1,
         start = "11:00",
         end = "11:25",
-        title = "API Standards Conference Welcome and OpenAPI in the Age of AI",
+        title = "API Standards Conference Welcome and API Standards in the Age of AI",
         speakers = listOf("Erik Wilde"),
         description = """
         OpenAPI has seen a lot of success since it was created as Swagger in 2010 and became OpenAPI in 2016. What is the reason for its continued momentum and how does the landscape change with AI entering the picture in a variety of ways? We look at how OpenAPI can help you, how OAI can help you using OpenAPI better, and how AI means that you have to slightly adjust the way you design and manage your APIs.
@@ -124,7 +124,7 @@ internal val allSlots: List<Slot> = listOf(
         day = 1,
         start = "12:00",
         end = "12:25",
-        title = "Securing Open Source CI/CD Pipelines: Lessons from Handling 2 Supply Chain Incidents",
+        title = "Securing AsyncAPI's CI/CD Pipelines: Lessons from Handling 2 Supply Chain Incidents",
         speakers = listOf("Florence Njeri", "Lukasz Gornicki"),
         description = """
         Open-source packages are now the primary attack surface used by threat actors. Rather than targeting enterprises directly, attackers are now compromising widely-used packages with a goal of reaching millions of CI/CD systems simultaneously through trusted releases.
@@ -396,20 +396,20 @@ internal val allSlots: List<Slot> = listOf(
         start = "16:30",
         end = "16:55",
         title = "GraphQL as the Execution Layer for AI Agents",
-        speakers = listOf("Pascal Senn"),
+        speakers = listOf("Michael Staib"),
     ),
     session(
         day = 2,
         start = "17:00",
         end = "17:25",
-        title = "Your AI Agent Is Only as Good as Its Schema: Designing Reliable MCP Tools with JSON Schema",
-        speakers = listOf("Ayodele Aransiola"),
+        title = "AsyncAPI in the Agentic Era: Giving AI Agents Ears",
+        speakers = listOf("Laurent Broudoux"),
         description = """
-        AI agents are becoming active consumers of APIs, but many of the contracts they rely on were designed only for traditional applications and human developers. That creates ambiguity, unreliable tool calls, inconsistent outputs, and unnecessary complexity when teams introduce MCP or other agent-based systems.
+        AI agents can call your APIs, but they are blind to what happens in your system. Meanwhile, your Kafka topics, message queues, and AsyncAPI contracts already provide a precise description of everything that happens and everything that can be triggered. So, how do you connect the two?
 
-        This talk explores why JSON Schema is becoming critical infrastructure for reliable AI tooling. Using MCP tools as a practical example, I’ll show how well-designed schemas can make agent interactions more predictable, improve validation, reduce ambiguity, and create clearer contracts between models and backend systems.
+        This session explores the role of AsyncAPI within agentic workflows. We will begin by addressing a specific limitation: the request/response model of the Model Context Protocol (MCP) forces an agent to rely on polling, whereas event-driven architectures are asynchronous by nature. We will examine ongoing developments within the MCP specification—such as subscriptions and notifications—and explore how an AsyncAPI contract can support them. A live demo with the open source reShapr project and Kafka shows it working. We’ll also cover the open questions: delivery semantics, filtering, auditing, tracing and access control.
 
-        The goal is to move the conversation beyond prompts and model choice, and focus on something more fundamental: if an agent cannot clearly understand what a tool accepts and returns, the quality of the model alone will not make the system reliable.
+        You’ll leave with a practical lens on which events to expose to agents, and what your AsyncAPI contract needs to become an agent-ready one.
         """.trimIndent(),
     ),
     session(
@@ -512,15 +512,22 @@ internal val allSlots: List<Slot> = listOf(
         day = 3,
         start = "14:00",
         end = "14:25",
-        title = "TBA",
-        speakers = listOf("Matthew Adams"),
+        title = "Your AI Agent Is Only as Good as Its Schema: Designing Reliable MCP Tools with JSON Schema",
+        speakers = listOf("Ayodele Aransiola"),
+        description = """
+        AI agents are becoming active consumers of APIs, but many of the contracts they rely on were designed only for traditional applications and human developers. That creates ambiguity, unreliable tool calls, inconsistent outputs, and unnecessary complexity when teams introduce MCP or other agent-based systems.
+
+        This talk explores why JSON Schema is becoming critical infrastructure for reliable AI tooling. Using MCP tools as a practical example, I’ll show how well-designed schemas can make agent interactions more predictable, improve validation, reduce ambiguity, and create clearer contracts between models and backend systems.
+
+        The goal is to move the conversation beyond prompts and model choice, and focus on something more fundamental: if an agent cannot clearly understand what a tool accepts and returns, the quality of the model alone will not make the system reliable.
+        """.trimIndent(),
     ),
     session(
         day = 3,
         start = "14:30",
         end = "15:25",
         title = "AsyncAPI Ambassador Panel - Can AsyncAPI help AI Agents Speak Event-Driven?",
-        speakers = listOf("Hugo Guerrero", "Naresh Jain", "Ludovic Dussart"),
+        speakers = listOf("Hugo Guerrero", "Naresh Jain", "Laurent Broudoux"),
     ),
     service(day = 3, start = "15:25", end = "15:55", title = "Break"),
     session(
@@ -528,6 +535,11 @@ internal val allSlots: List<Slot> = listOf(
         start = "15:55",
         end = "16:50",
         title = "Unconference: API standards 2027 working group",
+        description = """
+        "Unconference" starts with U! Do you have a demo to share, an itch to scratch, or ideas about where to take the conference? There's ample opportunity to bring your thoughts to the unconference table and seek or share feedback.
+
+        The unconference agenda will be created onsite - stay tuned for more info about how you can add your topics.
+        """.trimIndent(),
     ),
 )
 
