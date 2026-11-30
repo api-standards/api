@@ -527,7 +527,7 @@ internal val allSlots: List<Slot> = listOf(
         start = "14:30",
         end = "15:25",
         title = "AsyncAPI Ambassador Panel - Can AsyncAPI help AI Agents Speak Event-Driven?",
-        speakers = listOf("Hugo Guerrero", "Naresh Jain", "Laurent Broudoux"),
+        speakers = listOf("Hugo Guerrero", "Laurent Broudoux"),
     ),
     service(day = 3, start = "15:25", end = "15:55", title = "Break"),
     session(

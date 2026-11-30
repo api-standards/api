@@ -348,16 +348,6 @@ internal val allSpeakers: List<Speaker> = listOf(
         socials = listOf(Social(name = "GitHub", url = "https://github.com/miqui")),
     ),
     speaker(
-        "Naresh Jain",
-        title = "Founder",
-        company = "Specmatic",
-        socials = listOf(
-            Social(name = "LinkedIn", url = "https://www.linkedin.com/in/nareshjain/"),
-            Social(name = "GitHub", url = "https://github.com/nashjain"),
-        ),
-        photo = "https://github.com/nashjain.png?size=400",
-    ),
-    speaker(
         "Pubudu Gunatilaka",
         title = "Director & Head of Architecture, API Platform BU",
         company = "Choreo Labs",
