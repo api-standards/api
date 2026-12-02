@@ -281,7 +281,7 @@ internal val allSlots: List<Slot> = listOf(
         day = 2,
         start = "11:20",
         end = "11:45",
-        title = "Explaining GraphQL Federation to my non-technical wife",
+        title = "Explaining GraphQL Federation to my non-technical spouse",
         speakers = listOf("David Stutt"),
         description = """
         In this talk, I will explain the core concepts of GraphQL Federation as accessibly as possible. The goal is that you could show this talk to anyone non-technical (such as my wife!) and they'd be able to understand and follow along. Some example topics include what subgraphs and supergraphs are, what entities are, what composition directive are, etc. It will be a fun, interactive (with audience participation!) experience.
